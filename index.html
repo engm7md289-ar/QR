@@ -1,6 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
+<html lang="ar" dir="rtl"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>رمز QR للفاتورة</title>
@@ -13,7 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="QR الفاتورة">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <style>
 /* VOICE: هادئ ورسمي، أداة شغل يومية
    IDEA: إيصال فاتورة ضريبية مطبوع، الرمز هو الختم
@@ -80,12 +79,12 @@ button:disabled{opacity:.45;cursor:not-allowed}
     <div class="f">
       <label for="pw">الباسورد</label>
       <input id="pw" type="password" autocomplete="current-password">
-      <div id="pwErr" class="err" hidden>الباسورد غلط.</div>
+      <div id="pwErr" class="err" hidden="">الباسورد غلط.</div>
     </div>
     <button class="p" type="submit" style="width:100%">دخول</button>
   </form>
 </div>
-<div class="dlg no-print" id="pwDlg" hidden>
+<div class="dlg no-print" id="pwDlg" hidden="">
   <form class="panel" id="pwFrm" autocomplete="off">
     <h2>تغيير الباسورد</h2>
     <p class="sub" style="margin-bottom:16px">البرنامج هيطلع لك ملف index.html جديد بالباسوردات الجديدة. ارفعه على GitHub مكان القديم.</p>
@@ -101,7 +100,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
   <div class="top">
     <div><h1>رمز QR للفاتورة الضريبية</h1>
     <p class="sub">اكتب بيانات الفاتورة والرمز يتعمل فورًا، بنفس صيغة شيت الفاتورة بالظبط.</p></div>
-    <button type="button" id="pwBtn" class="no-print" hidden>تغيير الباسورد</button>
+    <button type="button" id="pwBtn" class="no-print" hidden="">تغيير الباسورد</button>
   </div>
 
   <div class="grid">
@@ -114,7 +113,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
       <div class="f">
         <label for="vat">الرقم الضريبي</label>
         <input id="vat" class="num" inputmode="numeric">
-        <div id="vatErr" class="err" hidden></div>
+        <div id="vatErr" class="err" hidden=""></div>
       </div>
       <hr>
       <p class="sect">بيانات الفاتورة</p>
@@ -2529,8 +2528,8 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 // ===== الباسوردات (متخزنة مشفرة SHA-256) =====
 // PASS_OWNER: باسورد صاحب البرنامج. PASS_TEAM: باسورد الناس اللي معاك.
 // عشان تقفل البرنامج عليك لوحدك: امسح الأكواد اللي جوه PASS_TEAM وخليها []
-const PASS_OWNER=['e37838828f7335c08e5249022d9537a4d8c1f350be1b84af32f8296647bd28b9'];
-const PASS_TEAM=[];
+const PASS_OWNER=['e11298cd0fdcbfe59a4701dfd2494a2a3815706b8029ef65a672d1fcd35480b3'];
+const PASS_TEAM=['8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'];
 // نسخة أصلية من الملف قبل أي تغيير، عشان نعمل منها نسخة بباسورد جديد
 const ORIGINAL='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
 
@@ -2714,6 +2713,4 @@ if('serviceWorker' in navigator && /^https?:$/.test(location.protocol)){
 render();
 }
 
-</script>
-</body>
-</html>
+</script></body></html>
